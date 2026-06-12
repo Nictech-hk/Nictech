@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nictech Limited | 智能弱電系統與IT技術整合專家</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        proGrey: {
+                            dark: '#2A2C31',    /* 專業深石墨灰 */
+                            bg: '#F5F6F8',      /* 乾淨淺灰底色 */
+                            text: '#2C3E50'     /* 沉穩內文灰 */
+                        },
+                        techBlue: '#00A4C5',     /* 科技青藍色 (主點綴) */
+                        warmOrange: '#E67E22'    /* 工會暖橙色 (次點綴) */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-proGrey-bg text-proGrey-text font-sans antialiased">
+
+    <header class="bg-proGrey-dark text-white border-b-4 border-techBlue sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-black tracking-wider text-white">NICTECH</span>
+                <span class="text-xs text-gray-400 tracking-light">Nictech Limited • 弱電工藝</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+                <a href="#about" class="hover:text-techBlue transition-colors">關於我們</a>
+                <a href="#services" class="hover:text-techBlue transition-colors">專業服務</a>
+                <a href="#expertise" class="hover:text-techBlue transition-colors">技術實力</a>
+                <a href="#community" class="hover:text-techBlue transition-colors">弱電工會</a>
+            </nav>
+            <div>
+                <a href="mailto:info@nictech.com" class="bg-techBlue hover:bg-opacity-90 text-white px-4 py-2 rounded text-sm font-bold transition-all shadow">
+                    聯絡我們
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-gradient-to-r from-proGrey-dark to-gray-800 text-white py-20 px-4 sm:px-6 lg:px-8 border-b border-gray-700">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block bg-techBlue bg-opacity-20 text-techBlue border border-techBlue border-opacity-40 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider mb-4">
+                Leader of Integrator
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-6">
+                特低電壓 (ELV) 與 IT 技術高階整合專家
+            </h1>
+            <p class="text-base sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-10">
+                Nictech Limited 成立於 2021 年。我們憑藉多年扎實的現場項目實戰經驗，能針對客戶多元的工程需求做出敏捷反應，為您量身打造最穩健的智能系統。
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto text-left">
+                <div class="bg-white bg-opacity-5 border border-gray-700 p-5 rounded-lg">
+                    <div class="text-techBlue text-xl mb-2">⚡ 快速 (Quick)</div>
+                    <div class="text-sm text-gray-400">現場項目經驗豐富，即時且靈活回應客戶的具體工程需求。</div>
+                </div>
+                <div class="bg-white bg-opacity-5 border border-gray-700 p-5 rounded-lg">
+                    <div class="text-techBlue text-xl mb-2">⚙️ 高效 (Efficient)</div>
+                    <div class="text-sm text-gray-400">利用豐富的行業經驗與最佳實踐，提供高效率、精準的問題解決方案。</div>
+                </div>
+                <div class="bg-white bg-opacity-5 border border-gray-700 p-5 rounded-lg">
+                    <div class="text-techBlue text-xl mb-2">💎 完美 (Quality)</div>
+                    <div class="text-sm text-gray-400">秉持承諾，在提供經濟解決方案的同時，堅持維持品質與完美的工藝。</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-16 px-4 max-w-5xl mx-auto text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">追求卓越的弱電整合工藝</h2>
+        <div class="h-1 w-16 bg-techBlue mx-auto mb-6"></div>
+        <p class="text-gray-600 leading-relaxed max-w-3xl mx-auto">
+            「Nictech Limited」自成立以來，幾年間砥礪前行，使團隊比以往更加強大。我們懷揣著成為「系統整合商領袖 (Leader of Integrator)」的願景，為各行各業的尊貴客戶提供最合適的客製化方案。
+        </p>
+    </section>
+
+    <section id="services" class="py-16 bg-gray-100 px-4 sm:px-6 lg:px-8 border-t border-b border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold text-gray-900">核心服務範疇</h2>
+                <p class="text-sm text-gray-500 mt-2">Integrated Security & Communication Systems</p>
+                <div class="h-1 w-16 bg-techBlue mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-gray-400 hover:border-techBlue hover:shadow-md transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center">
+                        <span class="text-techBlue mr-2">🔒</span> 安全防範與監控系統
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> CCTV 閉路電視監控系統</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Access Control 門禁管制系統</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Burglar Alarm 防盜報警系統</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Door Monitoring 門禁狀態監控</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-gray-400 hover:border-techBlue hover:shadow-md transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center">
+                        <span class="text-techBlue mr-2">🌐</span> 網絡與通訊基礎建設
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Enterprise Wi-Fi 無線網絡系統</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> CABD 公共天線系統</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Public Address 公共廣播系統</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Audio-Visual 音視頻分佈系統</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-gray-400 hover:border-techBlue hover:shadow-md transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center">
+                        <span class="text-techBlue mr-2">🏢</span> 智能建築與自動化控制
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> BMS 建築管理系統</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Car-park 智能停車場系統</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Automatic Swing Door 自動擺臂門</li>
+                        <li class="flex items-center"><span class="text-techBlue mr-2">•</span> Intercommunication 對講系統</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-6 max-w-md mx-auto">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-warmOrange hover:shadow-md transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center">
+                        <span class="text-warmOrange mr-2">🔋</span> 關鍵電力與後備支援
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center"><span class="text-warmOrange mr-2">•</span> Power Backup System 不斷電後備電源</li>
+                        <li class="flex items-center"><span class="text-warmOrange mr-2">•</span> UPS 穩壓與緊急電力切換系統</li>
+                        <li class="flex items-center"><span class="text-warmOrange mr-2">•</span> 確保 ELV 軟硬件長期處於健康狀態</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise" class="py-16 bg-proGrey-dark text-white px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl sm:text-3xl font-bold text-center mb-2">工匠級專業設備與應變實力</h2>
+            <p class="text-xs text-center text-gray-400 mb-8 uppercase tracking-widest">Technical Tools & Infrastructure</p>
+            <p class="text-gray-300 text-sm sm:text-base mb-8 text-center max-w-3xl mx-auto leading-relaxed">
+                我們備有豐富且先進的維護測試器材，確保現場施工與除錯精準、高效，讓軟硬件各司其職，維持最健康的生命週期。
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div class="bg-gray-800 p-4 rounded border-l-4 border-warmOrange flex justify-between items-center">
+                    <span>高精度光纖熔接機</span>
+                    <span class="text-xs font-mono bg-gray-700 text-gray-300 px-2 py-1 rounded">Fiber Optics Splicing Machine</span>
+                </div>
+                <div class="bg-gray-800 p-4 rounded border-l-4 border-warmOrange flex justify-between items-center">
+                    <span>線纜探測器與網絡測試儀</span>
+                    <span class="text-xs font-mono bg-gray-700 text-gray-300 px-2 py-1 rounded">Cable Detector & Tester</span>
+                </div>
+                <div class="bg-gray-800 p-4 rounded border-l-4 border-warmOrange flex justify-between items-center">
+                    <span>專業網絡壓線與電工工具箱</span>
+                    <span class="text-xs font-mono bg-gray-700 text-gray-300 px-2 py-1 rounded">RJ Crimping Tool Kit</span>
+                </div>
+                <div class="bg-gray-800 p-4 rounded border-l-4 border-warmOrange flex justify-between items-center">
+                    <span>重型鑽孔機及工程配件</span>
+                    <span class="text-xs font-mono bg-gray-700 text-gray-300 px-2 py-1 rounded">Drill Machine & Accessories</span>
+                </div>
+                <div class="bg-gray-800 p-4 rounded border-l-4 border-warmOrange flex justify-between items-center">
+                    <span>工業級線路標籤打印機</span>
+                    <span class="text-xs font-mono bg-gray-700 text-gray-300 px-2 py-1 rounded">Labeling Machine</span>
+                </div>
+                <div class="bg-gray-800 p-4 rounded border-l-4 border-warmOrange flex justify-between items-center">
+                    <span>鍍鋅線管精密彎管器</span>
+                    <span class="text-xs font-mono bg-gray-700 text-gray-300 px-2 py-1 rounded">GI Blender</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="community" class="py-16 px-4 max-w-4xl mx-auto">
+        <div class="bg-white border-2 border-dashed border-gray-300 rounded-2xl p-6 sm:p-10 text-center shadow-inner">
+            <span class="text-3xl mb-3 block">🤝</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-warmOrange mb-2">香港特低電壓工會 / ELV 弱電工會</h3>
+            <p class="text-xs text-gray-500 mb-4">Facebook Public Group • 擁有超過 3.4K 名專業成員</p>
+            <p class="text-gray-600 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto mb-6">
+                除了工程承攬，我們深耕香港本地弱電生態。建立無障礙的知識交流社群，讓同行和工程師可以自由分享科技資訊、施工心得、技術技巧。攜手推動 ELV 行業與時俱進！
+            </p>
+            <a href="https://www.facebook.com" target="_blank" class="inline-block bg-warmOrange hover:bg-opacity-95 text-white font-bold px-6 py-2.5 rounded shadow text-sm transition-all">
+                前往工會小組交流
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-proGrey-dark text-gray-400 py-8 text-center text-xs border-t border-gray-800">
+        <p class="mb-2">&copy; Nictech Limited. All Rights Reserved.</p>
+        <p class="text-gray-600">高效 • 快速 • 經濟 • 專注特低電壓與IT技術解決方案</p>
+    </footer>
+
+</body>
+</html>
